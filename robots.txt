@@ -1,0 +1,3 @@
+# Invented test website
+User-agent: *
+Disallow: /appointments-staff.html
